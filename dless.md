@@ -1,1 +1,1 @@
-$f(x) = \sum\pmabc$
+$f(x) = \sum\pm abc$
